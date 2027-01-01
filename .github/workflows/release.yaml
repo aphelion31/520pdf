@@ -8,6 +8,7 @@ on:
             - master
 
 permissions:
+    actions: write
     contents: write
 
 jobs:
@@ -62,3 +63,11 @@ jobs:
                   generate_release_notes: true
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+            # A release made by Actions starts no other workflow, so start the issue comments here.
+            - name: Comment on released issues
+              if: steps.check_tag.outputs.exists == 'false'
+              run: gh workflow run community.yml -R "$GITHUB_REPOSITORY" -f release="$VERSION"
+              env:
+                  GH_TOKEN: ${{ github.token }}
+                  VERSION: ${{ steps.get_version.outputs.version }}

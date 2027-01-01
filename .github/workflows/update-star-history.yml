@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   update:
-    if: github.repository == 'aphelion31/520pdf'
+    if: github.repository == 'aphelionhq/520pdf'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
