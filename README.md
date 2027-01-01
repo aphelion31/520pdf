@@ -12,10 +12,10 @@
   36 local PDF, Office, OCR, image, and ATS resume tools in one Rust binary — 10.8× less RAM, 4.9× faster API, zero Node runtime.
 </p>
 
-[![Last Commit](https://img.shields.io/github/last-commit/aphelion31/520pdf/master?style=flat-square&logo=github)](https://github.com/aphelion31/520pdf/commits/master)
-[![GitHub Stars](https://img.shields.io/github/stars/aphelion31/520pdf?style=flat-square&logo=github)](https://github.com/aphelion31/520pdf/stargazers)
-[![Release](https://img.shields.io/github/v/release/aphelion31/520pdf?style=flat-square&logo=github)](https://github.com/aphelion31/520pdf/releases)
-[![License](https://img.shields.io/github/license/aphelion31/520pdf?style=flat-square)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/aphelionhq/520pdf/master?style=flat-square&logo=github)](https://github.com/aphelionhq/520pdf/commits/master)
+[![GitHub Stars](https://img.shields.io/github/stars/aphelionhq/520pdf?style=flat-square&logo=github)](https://github.com/aphelionhq/520pdf/stargazers)
+[![Release](https://img.shields.io/github/v/release/aphelionhq/520pdf?style=flat-square&logo=github)](https://github.com/aphelionhq/520pdf/releases)
+[![License](https://img.shields.io/github/license/aphelionhq/520pdf?style=flat-square)](LICENSE)
 
 [![Rust + Axum 0.8](https://img.shields.io/badge/backend-Rust%20%2B%20Axum%200.8-b7281e?style=flat-square&logo=rust&logoColor=white)](src/http/workbench.rs)
 [![React Router 8](https://img.shields.io/badge/frontend-React%20Router%208-161210?style=flat-square&logo=react&logoColor=white)](web/app/root.tsx)
@@ -212,7 +212,7 @@ BASE=http://127.0.0.1:8080 node tools/e2e.mjs             # Headless Chromium E2
 ## Star History
 
 <p>
-  <img src="docs/images/star-history.svg" alt="aphelion31/520pdf cumulative GitHub stars over time" width="800">
+  <img src="docs/images/star-history.svg" alt="aphelionhq/520pdf cumulative GitHub stars over time" width="800">
 </p>
 
 <p><em>Updated automatically by <code>github-actions[bot]</code> via <a href=".github/workflows/update-star-history.yml">update-star-history.yml</a>.</em></p>

@@ -143,16 +143,16 @@ def render_svg(repository: str, dates: list[dt.date], today: dt.date | None = No
 
 
 def _self_test() -> None:
-    empty_svg = render_svg("aphelion31/520pdf", [], dt.date(2026, 11, 27))
+    empty_svg = render_svg("aphelionhq/520pdf", [], dt.date(2026, 11, 27))
     assert "<svg " in empty_svg and "0 stars" in empty_svg
     sample = [dt.date(2026, 10, 1), dt.date(2026, 11, 20), dt.date(2026, 11, 26)]
-    pop_svg = render_svg("aphelion31/520pdf", sample, dt.date(2026, 11, 27))
+    pop_svg = render_svg("aphelionhq/520pdf", sample, dt.date(2026, 11, 27))
     assert "<svg " in pop_svg and "3 stars" in pop_svg and "+1 this week so far" in pop_svg
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--repo", default="aphelion31/520pdf")
+    parser.add_argument("--repo", default="aphelionhq/520pdf")
     parser.add_argument("--output", type=Path, default=Path("docs/images/star-history.svg"))
     parser.add_argument("--allow-anonymous", action="store_true")
     parser.add_argument("--self-test", action="store_true")
